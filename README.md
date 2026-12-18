@@ -96,3 +96,5 @@ Blending of replication with transaction processing
 ## Testing
 
 [Elle: Inferring Isolation Anomalies from Experimental Observations](https://arxiv.org/abs/2003.10554)
+
+[DurableStore: Zero-dependency Rust embedded byte store with gated fault-injection crash-recovery testing and pre-recovery journal inspection](https://github.com/nazeeh111/DurableStore)
